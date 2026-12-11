@@ -1,15 +1,14 @@
 {
+  "name": "m0th3rch1p-profile",
+  "version": "2.0.0",
+  "private": true,
   "type": "module",
-  "name": "readme-messages",
-  "version": "0.0.0",
-  "devDependencies": {
-    "eslint": "^7.27.0",
-    "eslint-config-prettier": "^8.3.0",
-    "prettier": "2.3.0"
+  "description": "Zero-dependency SVG header generator for github.com/m0th3rch1p",
+  "engines": {
+    "node": ">=20.0.0"
   },
-  "dependencies": {
-    "date-fns": "^4.1.0",
-    "got": "^14.4.5",
-    "js-quantities": "^1.8.0"
+  "scripts": {
+    "build": "node scripts/build-header.mjs",
+    "build:offline": "node scripts/build-header.mjs --offline"
   }
 }

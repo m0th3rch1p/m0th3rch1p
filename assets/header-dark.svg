@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="272" viewBox="0 0 860 272" fill="none" role="img" aria-label="Njagi Muriithi (m0th3rch1p) — Full-Stack Systems Engineer and Cloud Architect in Nairobi, Kenya">
+  <title>Njagi Muriithi // m0th3rch1p — BlackCat Signal Commons</title>
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    .chrome-cmd { font-size: 11.5px; fill: #7d8590; }
+    .chrome-host { fill: #3fb950; font-weight: 600; }
+    .chrome-loc { font-size: 11px; fill: #7d8590; letter-spacing: 0.4px; }
+    .eyebrow { font-size: 10px; font-weight: 600; fill: #3fb950; letter-spacing: 1.5px; }
+    .name { font-size: 30px; font-weight: 700; fill: #e6edf3; letter-spacing: -0.6px; }
+    .handle { font-size: 16px; font-weight: 500; fill: #7d8590; }
+    .role { font-size: 14.5px; font-weight: 600; fill: #b1bac4; }
+    .thesis { font-size: 12.8px; font-weight: 400; fill: #7d8590; }
+    .card-lbl { font-size: 9px; font-weight: 600; fill: #7d8590; letter-spacing: 1px; }
+    .card-val { font-size: 11.5px; font-weight: 600; fill: #e6edf3; }
+    .footer-cmd { font-size: 11.5px; fill: #b1bac4; }
+    .footer-prompt { fill: #3fb950; font-weight: 700; }
+    .footer-meta { font-size: 10.5px; fill: #7d8590; }
+    .arena-hdr { font-size: 9.2px; font-weight: 600; fill: #7d8590; letter-spacing: 1px; }
+    .arena-live { font-size: 9.2px; font-weight: 700; fill: #3fb950; letter-spacing: 0.8px; }
+    .track-lbl { font-size: 8.5px; font-weight: 600; fill: #7d8590; }
+    .arena-sub { font-size: 8.5px; fill: #7d8590; letter-spacing: 0.4px; }
+    .go { fill: #1a222d; stroke: #242f3e; stroke-width: 0.6; }
+    .gk { fill: #3fb950; fill-opacity: 0.74; }
+    .gp { fill: #f5b82e; fill-opacity: 0.74; }
+    .gs { fill: #58a6ff; fill-opacity: 0.74; }
+    .gc { fill: #3fb950; fill-opacity: 0.74; }
+    .b { fill-opacity: 0.96; }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink-cursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes cat-blink {
+      0%, 44%, 48%, 94%, 98%, 100% { transform: scaleY(1); }
+      46%, 96% { transform: scaleY(0.1); }
+    }
+    @keyframes scan-step {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(214.4px); }
+    }
+
+    .live-dot {
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+    .cursor {
+      fill: #3fb950;
+      animation: blink-cursor 1.1s step-end infinite;
+    }
+    .cat-eyes {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cat-blink 6.5s ease-in-out infinite;
+    }
+    .playhead {
+      animation: scan-step 4.8s steps(16, end) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot, .cursor, .cat-eyes, .playhead {
+        animation: none;
+      }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="858" height="270" rx="12"/>
+    </clipPath>
+    <clipPath id="grid-clip">
+      <rect x="620" y="150" width="214" height="56" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main container -->
+  <g clip-path="url(#frame-clip)">
+    <rect x="1" y="1" width="858" height="270" fill="#121821"/>
+
+    <!-- Top terminal chrome -->
+    <rect x="1" y="1" width="858" height="35" fill="#161d27"/>
+    <line x1="1" y1="36" x2="859" y2="36" stroke="#1f2733" stroke-width="1"/>
+
+    <!-- Minimal rack dots -->
+    <circle cx="22" cy="18.5" r="4" fill="#484f58" fill-opacity="0.7"/>
+    <circle cx="36" cy="18.5" r="4" fill="#484f58" fill-opacity="0.5"/>
+    <circle cx="50" cy="18.5" r="4" fill="#484f58" fill-opacity="0.35"/>
+
+    <text x="66" y="22.5" class="mono chrome-cmd">
+      <tspan class="chrome-host">m0th3rch1p@blackcat</tspan>:~$ cat /etc/motd
+    </text>
+
+    <!-- Live Nairobi indicator -->
+    <circle cx="678" cy="18.5" r="3.5" fill="#3fb950" class="live-dot"/>
+    <text x="834" y="22.5" text-anchor="end" class="mono chrome-loc">NAIROBI · EAT (UTC+3)</text>
+
+    <!-- Left Column: Identity & Telemetry -->
+    <text x="26" y="64" class="mono eyebrow">SYSTEMS ARCHITECTURE · OFFLINE-FIRST · SIGNAL COMMONS</text>
+
+    <text x="26" y="102" class="sans name">Njagi Muriithi<tspan dx="12" class="mono handle">// m0th3rch1p</tspan></text>
+
+    <text x="26" y="128" class="sans role">Full-Stack Systems Engineer &amp; Cloud Architect</text>
+    <text x="26" y="150" class="sans thesis">Resilient local-first software, M-Pesa pipelines &amp; deterministic cores — zero theater.</text>
+
+    <!-- Telemetry Cards Row -->
+    <!-- Card 1: Nairobi Weather -->
+    <rect x="26" y="170" width="218" height="48" rx="7" fill="#0f141c" stroke="#242d3a" stroke-width="1"/>
+    <text x="38" y="185" class="mono card-lbl">NAIROBI FORECAST</text>
+    
+        <g transform="translate(38, 194)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <circle cx="5.2" cy="5.2" r="2.4" stroke="#f5b82e" fill="#f5b82e" fill-opacity="0.22"/>
+          <line x1="5.2" y1="0.9" x2="5.2" y2="1.9" stroke="#f5b82e"/>
+          <line x1="1.1" y1="5.2" x2="2.0" y2="5.2" stroke="#f5b82e"/>
+          <line x1="2.2" y1="2.2" x2="2.9" y2="2.9" stroke="#f5b82e"/>
+          <path d="M4.5 11.8h6.4a2.3 2.3 0 0 0 .3-4.58 3.2 3.2 0 0 0-6.12-.72 2.1 2.1 0 0 0-.58 4.15z" fill="#0f141c" stroke="#b1bac4"/>
+        </g>
+    <text x="58" y="205.5" class="mono card-val">24°C (75°F) · Pt. Cloudy</text>
+
+    <!-- Card 2: Local Day -->
+    <rect x="254" y="170" width="118" height="48" rx="7" fill="#0f141c" stroke="#242d3a" stroke-width="1"/>
+    <text x="266" y="185" class="mono card-lbl">LOCAL DAY</text>
+    <text x="266" y="205.5" class="mono card-val">Friday</text>
+
+    <!-- Card 3: Stack Budget -->
+    <rect x="382" y="170" width="186" height="48" rx="7" fill="#0f141c" stroke="#242d3a" stroke-width="1"/>
+    <text x="394" y="185" class="mono card-lbl">INFRA BUDGET</text>
+    <text x="394" y="205.5" class="mono card-val">1 VPS · SQLite · 0 K8s</text>
+
+    <!-- Vertical Divider -->
+    <line x1="588" y1="52" x2="588" y2="220" stroke="#1f2733" stroke-width="1"/>
+
+    <!-- Right Column: BlackCat Perched on Signal Commons Arena -->
+    <text x="605" y="63" class="mono arena-hdr">SIGNAL COMMONS</text>
+    <text x="834" y="63" text-anchor="end" class="mono arena-live">4x16 ARENA</text>
+
+    <!-- Sequencer Shelf Line (drawn beneath cat paws for clean layering) -->
+    <line x1="604" y1="144" x2="834" y2="144" stroke="#242d3a" stroke-width="1.2"/>
+
+    <!-- Minimalist Geometric Black Cat Silhouette perched on shelf y=144 -->
+    <g transform="translate(672, 74)">
+      <!-- Tail outline behind, inner fill on top (clean crisp rim without center line) -->
+      <path d="M56 64 C74 64, 83 56, 80 46 C78 39, 70 40, 72 47"
+            stroke="#384354" stroke-width="7.4" stroke-linecap="round" fill="none"/>
+      <path d="M56 64 C74 64, 83 56, 80 46 C78 39, 70 40, 72 47"
+            stroke="#070a0f" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+      <!-- Sitting body resting flush on shelf -->
+      <path d="M24 70 C21 54, 24 38, 32 31 L50 31 C58 39, 61 55, 58 70 Z"
+            fill="#070a0f" stroke="#384354" stroke-width="1.2" stroke-linejoin="round"/>
+
+      <!-- Head & pointed ears -->
+      <path d="M27 25 L26 8 L36 16 C39 15, 43 15, 46 16 L56 8 L55 25 C56 32, 50 37, 41 37 C32 37, 26 32, 27 25 Z"
+            fill="#070a0f" stroke="#384354" stroke-width="1.2" stroke-linejoin="round"/>
+
+      <!-- Subtle inner ears -->
+      <polygon points="29,13 34,17.5 29.5,20" fill="#1f2633"/>
+      <polygon points="53,13 48,17.5 52.5,20" fill="#1f2633"/>
+
+      <!-- Glowing amber eyes (periodic blink) -->
+      <g class="cat-eyes">
+        <ellipse cx="35.5" cy="25.5" rx="2.7" ry="2.2" fill="#f5b82e"/>
+        <ellipse cx="46.5" cy="25.5" rx="2.7" ry="2.2" fill="#f5b82e"/>
+        <rect x="35" y="23.9" width="1" height="3.2" rx="0.5" fill="#070a0f"/>
+        <rect x="46" y="23.9" width="1" height="3.2" rx="0.5" fill="#070a0f"/>
+      </g>
+
+      <!-- Minimal whiskers -->
+      <g stroke="#7d8590" stroke-width="0.9" stroke-linecap="round" opacity="0.7">
+        <line x1="25" y1="27.5" x2="17" y2="26.5"/>
+        <line x1="25" y1="30" x2="17.5" y2="31"/>
+        <line x1="57" y1="27.5" x2="65" y2="26.5"/>
+        <line x1="57" y1="30" x2="64.5" y2="31"/>
+      </g>
+
+      <!-- Front paws resting cleanly on top of shelf edge -->
+      <ellipse cx="35" cy="69.5" rx="4.2" ry="2.1" fill="#070a0f" stroke="#384354" stroke-width="1"/>
+      <ellipse cx="47" cy="69.5" rx="4.2" ry="2.1" fill="#070a0f" stroke="#384354" stroke-width="1"/>
+    </g>
+
+    <!-- 4x16 Rhythm Sequencer Grid -->
+    <text x="605" y="160.5" class="mono track-lbl">K</text>
+    <rect x="621" y="152" width="10" height="10" rx="2" class="gk b"/>
+    <rect x="634.4" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="647.8" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="661.2" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="674.6" y="152" width="10" height="10" rx="2" class="gk b"/>
+    <rect x="688" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="701.4" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="714.8" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="728.2" y="152" width="10" height="10" rx="2" class="gk b"/>
+    <rect x="741.6" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="755" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="768.4" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="781.8" y="152" width="10" height="10" rx="2" class="gk b"/>
+    <rect x="795.2" y="152" width="10" height="10" rx="2" class="go"/>
+    <rect x="808.6" y="152" width="10" height="10" rx="2" class="gk"/>
+    <rect x="822" y="152" width="10" height="10" rx="2" class="go"/>
+    <text x="605" y="174.5" class="mono track-lbl">P</text>
+    <rect x="621" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="634.4" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="647.8" y="166" width="10" height="10" rx="2" class="gp"/>
+    <rect x="661.2" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="674.6" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="688" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="701.4" y="166" width="10" height="10" rx="2" class="gp"/>
+    <rect x="714.8" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="728.2" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="741.6" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="755" y="166" width="10" height="10" rx="2" class="gp"/>
+    <rect x="768.4" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="781.8" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="795.2" y="166" width="10" height="10" rx="2" class="gp"/>
+    <rect x="808.6" y="166" width="10" height="10" rx="2" class="go"/>
+    <rect x="822" y="166" width="10" height="10" rx="2" class="gp"/>
+    <text x="605" y="188.5" class="mono track-lbl">S</text>
+    <rect x="621" y="180" width="10" height="10" rx="2" class="gs b"/>
+    <rect x="634.4" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="647.8" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="661.2" y="180" width="10" height="10" rx="2" class="gs"/>
+    <rect x="674.6" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="688" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="701.4" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="714.8" y="180" width="10" height="10" rx="2" class="gs"/>
+    <rect x="728.2" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="741.6" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="755" y="180" width="10" height="10" rx="2" class="gs"/>
+    <rect x="768.4" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="781.8" y="180" width="10" height="10" rx="2" class="gs b"/>
+    <rect x="795.2" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="808.6" y="180" width="10" height="10" rx="2" class="go"/>
+    <rect x="822" y="180" width="10" height="10" rx="2" class="go"/>
+    <text x="605" y="202.5" class="mono track-lbl">C</text>
+    <rect x="621" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="634.4" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="647.8" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="661.2" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="674.6" y="194" width="10" height="10" rx="2" class="gc b"/>
+    <rect x="688" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="701.4" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="714.8" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="728.2" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="741.6" y="194" width="10" height="10" rx="2" class="gc"/>
+    <rect x="755" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="768.4" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="781.8" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="795.2" y="194" width="10" height="10" rx="2" class="go"/>
+    <rect x="808.6" y="194" width="10" height="10" rx="2" class="gc"/>
+    <rect x="822" y="194" width="10" height="10" rx="2" class="go"/>
+
+    <!-- Subtle travelling playhead column -->
+    <g clip-path="url(#grid-clip)">
+      <rect x="620" y="150" width="12" height="56" rx="2" fill="#3fb950" fill-opacity="0.14" class="playhead"/>
+    </g>
+
+    <!-- Grid Legend -->
+    <text x="605" y="220" class="mono arena-sub">KICK · PULSE · SYNC · CHIME</text>
+    <text x="834" y="220" text-anchor="end" class="mono arena-sub">939MB VPS</text>
+
+    <!-- Bottom CLI Footer -->
+    <rect x="1" y="236" width="858" height="35" fill="#161d27"/>
+    <line x1="1" y1="236" x2="859" y2="236" stroke="#1f2733" stroke-width="1"/>
+
+    <text x="26" y="257.5" class="mono footer-cmd">
+      <tspan class="footer-prompt">$</tspan> curl -H "Accept: text/markdown" https://blackcat.co.ke<tspan dx="5" class="cursor">▌</tspan>
+    </text>
+
+    <text x="834" y="257.5" text-anchor="end" class="mono footer-meta">blackcat.co.ke/api/mcp · zero-asset build</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="858" height="270" rx="12" stroke="#242d3a" stroke-width="1.2"/>
+</svg>
