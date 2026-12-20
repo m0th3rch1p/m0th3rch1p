@@ -125,7 +125,7 @@
     <!-- Card 2: Local Day -->
     <rect x="254" y="170" width="118" height="48" rx="7" fill="#0f141c" stroke="#242d3a" stroke-width="1"/>
     <text x="266" y="185" class="mono card-lbl">LOCAL DAY</text>
-    <text x="266" y="205.5" class="mono card-val">Saturday</text>
+    <text x="266" y="205.5" class="mono card-val">Sunday</text>
 
     <!-- Card 3: Stack Budget -->
     <rect x="382" y="170" width="186" height="48" rx="7" fill="#0f141c" stroke="#242d3a" stroke-width="1"/>
